@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Norbert Wiener Institute | Trustworthy AI for Scientific Discovery</title>
+
+<meta name="description" content="Norbert Wiener Institute is an independent research and technology initiative advancing computational intelligence for science and industry.">
+
+<style>
+:root {
+    --navy: #10243A;
+    --blue: #245B78;
+    --teal: #4B9A91;
+    --light: #F4F7FA;
+    --white: #FFFFFF;
+    --text: #263746;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+    background: var(--white);
+}
+
+header {
+    background: var(--white);
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #E8EDF1;
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    color: var(--teal);
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--teal);
+}
+
+.hero {
+    background: linear-gradient(120deg, #10243A, #1B4660);
+    color: white;
+    padding: 125px 10%;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.eyebrow {
+    color: #80C7BB;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 61px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 700px;
+    color: #DCE7EE;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 13px 27px;
+    background: var(--teal);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.section-label {
+    color: var(--teal);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: 34px;
+    margin: 15px 0 25px;
+}
+
+.about {
+    max-width: 900px;
+}
+
+.about p {
+    font-size: 17px;
+    color: #526371;
+}
+
+.mission {
+    background: var(--light);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #E5EBEF;
+    border-radius: 6px;
+}
+
+.card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #60717E;
+    font-size: 14px;
+}
+
+.projects {
+    background: white;
+}
+
+.project-note {
+    background: var(--light);
+    padding: 25px;
+    border-left: 4px solid var(--teal);
+    max-width: 850px;
+    color: #526371;
+}
+
+.contact {
+    background: var(--navy);
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact p {
+    color: #DCE7EE;
+}
+
+footer {
+    background: #0B1928;
+    color: #B8C6D0;
+    padding: 30px 10%;
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 85px 8%;
+    }
+
+    section {
+        padding: 65px 8%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        NORBERT WIENER INSTITUTE
+        <span>NWI · RESEARCH & TECHNOLOGY</span>
+    </div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">Independent Research & Technology Initiative</div>
+
+        <h1>Advancing Computational Intelligence for Science and Industry</h1>
+
+        <p>
+            Developing trustworthy artificial intelligence and computational
+            approaches to advance scientific discovery and biomedical research.
+        </p>
+
+        <a href="#research" class="button">Explore Our Research</a>
+    </div>
+</section>
+
+<section id="about">
+    <div class="about">
+        <div class="section-label">About NWI</div>
+
+        <h2>Research at the Intersection of AI and Science</h2>
+
+        <p>
+            Norbert Wiener Institute (NWI) is an independent research and
+            technology initiative focused on computational intelligence,
+            trustworthy artificial intelligence, and data-driven scientific
+            discovery.
+        </p>
+
+        <br>
+
+        <p>
+            Our work explores computational methods that make artificial
+            intelligence more reliable, interpretable, and robust in complex
+            scientific and biomedical environments.
+        </p>
+    </div>
+</section>
+
+<section class="mission" id="research">
+    <div class="section-label">Research Directions</div>
+
+    <h2>Our Research Areas</h2>
+
+    <div class="mission-grid">
+
+        <div class="card">
+            <h3>Trustworthy AI</h3>
+            <p>
+                Reliability, uncertainty quantification, calibration,
+                robustness, and distribution shift in machine learning.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Computational Genomics</h3>
+            <p>
+                Computational approaches for genomic interpretation,
+                transcriptomics, and biological data analysis.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Multi-Omics Integration</h3>
+            <p>
+                Integrating genomics, transcriptomics, proteomics,
+                metabolomics, and epigenomics.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Single-Cell & Spatial Omics</h3>
+            <p>
+                Computational analysis of cellular heterogeneity,
+                spatial organization, and tissue-level biology.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>AI in Biomedical Research</h3>
+            <p>
+                Machine learning methods for clinical prediction,
+                biomedical data analysis, and medical AI reliability.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Scientific Machine Learning</h3>
+            <p>
+                Data-driven computational methods for scientific
+                modeling and discovery.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="projects" id="projects">
+    <div class="section-label">Research & Development</div>
+
+    <h2>Research Projects</h2>
+
+    <div class="project-note">
+        NWI is developing computational research projects and open
+        scientific tools focused on trustworthy AI, biomedical
+        data analysis, and computational discovery.
+
+        Further project descriptions and research outputs
+        will be published as they become available.
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-label">Connect With Us</div>
+
+    <h2>Collaborate With NWI</h2>
+
+    <p>
+        We welcome scientific collaboration, research discussions,
+        and connections with researchers working across computational
+        intelligence and biomedical discovery.
+    </p>
+
+    <a href="mailto:contact@genomicforesight.com" class="button">
+        Contact NWI
+    </a>
+</section>
+
+</main>
+
+<footer>
+    © 2026 Norbert Wiener Institute (NWI).
+    Independent Research & Technology Initiative.
+    All rights reserved.
+</footer>
+
+</body>
+</html>
