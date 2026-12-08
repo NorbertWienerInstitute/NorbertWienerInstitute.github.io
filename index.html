@@ -6,7 +6,7 @@
 
 <title>Norbert Wiener Institute | Trustworthy AI for Scientific Discovery</title>
 
-<meta name="description" content="Norbert Wiener Institute is an independent research and technology initiative advancing computational intelligence for science and industry.">
+<meta name="description" content="Norbert Wiener Institute (NWI) is an independent research and technology initiative advancing trustworthy AI, computational biology, and scientific discovery.">
 
 <style>
 :root {
@@ -60,7 +60,7 @@ header {
 
 nav {
     display: flex;
-    gap: 25px;
+    gap: 22px;
 }
 
 nav a {
@@ -113,6 +113,24 @@ nav a:hover {
     text-decoration: none;
     font-weight: bold;
     border-radius: 4px;
+}
+
+.button-small {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 9px 18px;
+    background: transparent;
+    color: var(--teal);
+    border: 1.5px solid var(--teal);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+.button-small:hover {
+    background: var(--teal);
+    color: white;
 }
 
 section {
@@ -171,6 +189,17 @@ h2 {
     font-size: 14px;
 }
 
+.card ul {
+    margin-top: 12px;
+    padding-left: 18px;
+    color: #60717E;
+    font-size: 14px;
+}
+
+.card ul li {
+    margin-bottom: 5px;
+}
+
 .projects {
     background: white;
 }
@@ -181,6 +210,118 @@ h2 {
     border-left: 4px solid var(--teal);
     max-width: 850px;
     color: #526371;
+}
+
+.education {
+    background: var(--light);
+}
+
+.course-intro {
+    max-width: 850px;
+    color: #526371;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.course-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #E5EBEF;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.course-card p {
+    color: #60717E;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.course-card ul {
+    margin-top: 8px;
+    padding-left: 18px;
+    color: #60717E;
+    font-size: 13px;
+    flex-grow: 1;
+}
+
+.course-card ul li {
+    margin-bottom: 4px;
+}
+
+.academy-cta {
+    margin-top: 45px;
+    background: white;
+    padding: 35px;
+    border-left: 4px solid var(--teal);
+    max-width: 850px;
+}
+
+.academy-cta h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.academy-cta p {
+    color: #526371;
+    font-size: 15px;
+}
+
+.publications {
+    background: white;
+}
+
+.pub-note {
+    background: var(--light);
+    padding: 25px;
+    border-left: 4px solid var(--teal);
+    max-width: 850px;
+    color: #526371;
+}
+
+.opportunities {
+    background: var(--light);
+}
+
+.opp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.opp-card {
+    background: white;
+    padding: 30px;
+    border: 1px solid #E5EBEF;
+    border-radius: 6px;
+}
+
+.opp-card h3 {
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.opp-card p {
+    color: #60717E;
+    font-size: 14px;
+    margin-bottom: 10px;
 }
 
 .contact {
@@ -194,6 +335,22 @@ h2 {
 
 .contact p {
     color: #DCE7EE;
+}
+
+.contact-info {
+    margin-top: 30px;
+    font-size: 15px;
+    color: #DCE7EE;
+    line-height: 2;
+}
+
+.contact-info a {
+    color: #80C7BB;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
 }
 
 footer {
@@ -213,7 +370,7 @@ footer {
     nav {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px;
+        gap: 14px;
     }
 
     .hero {
@@ -239,6 +396,9 @@ footer {
         <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#publications">Publications</a>
+        <a href="#opportunities">Opportunities</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
@@ -247,7 +407,7 @@ footer {
 
 <section class="hero">
     <div class="hero-content">
-        <div class="eyebrow">Independent Research & Technology Initiative</div>
+        <div class="eyebrow">Trustworthy AI for Scientific and Biomedical Discovery</div>
 
         <h1>Advancing Computational Intelligence for Science and Industry</h1>
 
@@ -356,6 +516,138 @@ footer {
     </div>
 </section>
 
+<section class="education" id="education">
+    <div class="section-label">Education & Professional Training</div>
+
+    <h2>NWI Academy</h2>
+
+    <p class="course-intro">
+        NWI Academy offers specialized educational programs in computational science,
+        artificial intelligence, biomedical data analysis, and scientific programming.
+        Our courses connect theoretical foundations with practical applications,
+        helping learners develop the computational skills required for research,
+        innovation, and professional development.
+    </p>
+
+    <div class="course-grid">
+
+        <div class="course-card">
+            <h3>Computational Neuroscience</h3>
+            <p>Explore the computational principles underlying neural systems.</p>
+            <ul>
+                <li>Mathematical models of neurons</li>
+                <li>Leaky Integrate-and-Fire & Hodgkin–Huxley models</li>
+                <li>Biological neural networks</li>
+                <li>Neural coding and information theory</li>
+                <li>Computational analysis of neural data</li>
+            </ul>
+            <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button-small">Express Interest</a>
+        </div>
+
+        <div class="course-card">
+            <h3>Data Analytics & Business Intelligence</h3>
+            <p>Transform raw data into meaningful insights.</p>
+            <ul>
+                <li>Data analysis fundamentals</li>
+                <li>SQL and database concepts</li>
+                <li>Data cleaning and preparation</li>
+                <li>Data visualization</li>
+                <li>Power BI and dashboard development</li>
+            </ul>
+            <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button-small">Express Interest</a>
+        </div>
+
+        <div class="course-card">
+            <h3>Scientific Python</h3>
+            <p>Python programming for scientific computing and research.</p>
+            <ul>
+                <li>Python fundamentals</li>
+                <li>NumPy and Pandas</li>
+                <li>Data visualization</li>
+                <li>Scientific computing</li>
+                <li>Practical research projects</li>
+            </ul>
+            <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button-small">Express Interest</a>
+        </div>
+
+        <div class="course-card">
+            <h3>EEG Signal Processing with Python</h3>
+            <p>Computational methods for neural signal analysis.</p>
+            <ul>
+                <li>EEG fundamentals</li>
+                <li>Signal preprocessing</li>
+                <li>Filtering and artifact detection</li>
+                <li>Frequency-domain analysis</li>
+                <li>Feature extraction & ML for EEG</li>
+            </ul>
+            <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button-small">Express Interest</a>
+        </div>
+
+    </div>
+
+    <div class="academy-cta">
+        <h3>Interested in Our Courses?</h3>
+        <p>
+            Complete the pre-registration form to express your interest.
+            Course schedules, duration, prerequisites, and fees will be announced separately.
+            Submitting this form does not constitute final enrollment or create a payment obligation.
+        </p>
+        <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button">Pre-Register for Courses</a>
+    </div>
+</section>
+
+<section class="publications" id="publications">
+    <div class="section-label">Scientific Output</div>
+
+    <h2>Publications</h2>
+
+    <div class="pub-note">
+        NWI publications — including peer-reviewed articles, preprints, technical reports,
+        and open scientific resources — will be listed here as they become available.
+        We are committed to open, reproducible, and transparent scientific communication.
+    </div>
+</section>
+
+<section class="opportunities" id="opportunities">
+    <div class="section-label">Join & Collaborate</div>
+
+    <h2>Opportunities</h2>
+
+    <div class="opp-grid">
+
+        <div class="opp-card">
+            <h3>Research Collaboration</h3>
+            <p>
+                We welcome collaborations with universities, research centers,
+                and industry partners working on trustworthy AI, computational biology,
+                and biomedical data science.
+            </p>
+            <a href="mailto:research@nwi-institute.org" class="button-small">Contact Research Team</a>
+        </div>
+
+        <div class="opp-card">
+            <h3>Graduate & Early-Career Researchers</h3>
+            <p>
+                Opportunities for graduate students and early-career researchers
+                interested in computational research, scientific machine learning,
+                and biomedical AI.
+            </p>
+            <a href="mailto:join@nwi-institute.org" class="button-small">Express Interest</a>
+        </div>
+
+        <div class="opp-card">
+            <h3>Industry & Applied Projects</h3>
+            <p>
+                NWI engages with industry partners on applied research, data analysis,
+                and computational modeling projects in health, life sciences,
+                and AI-driven domains.
+            </p>
+            <a href="mailto:contact@nwi-institute.org" class="button-small">Discuss a Project</a>
+        </div>
+
+    </div>
+</section>
+
 <section class="contact" id="contact">
     <div class="section-label">Connect With Us</div>
 
@@ -367,9 +659,13 @@ footer {
         intelligence and biomedical discovery.
     </p>
 
-    <a href="mailto:contact@genomicforesight.com" class="button">
-        Contact NWI
-    </a>
+    <div class="contact-info">
+        General Inquiries: <a href="mailto:contact@nwi-institute.org">contact@nwi-institute.org</a><br>
+        Research Collaborations: <a href="mailto:research@nwi-institute.org">research@nwi-institute.org</a><br>
+        Join & Opportunities: <a href="mailto:join@nwi-institute.org">join@nwi-institute.org</a>
+    </div>
+
+    <a href="mailto:contact@nwi-institute.org" class="button">Contact NWI</a>
 </section>
 
 </main>
