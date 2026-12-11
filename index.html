@@ -3,11 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Norbert Wiener Institute | Trustworthy AI for Scientific Discovery</title>
-
-<meta name="description" content="Norbert Wiener Institute (NWI) is an independent research and technology organization advancing trustworthy AI, computational biology, and scientific discovery.">
-
+<title>Norbert Wiener Institute | International Call for Researchers</title>
+<meta name="description" content="Norbert Wiener Institute (NWI) invites researchers worldwide to join our international research community in trustworthy AI, computational biology, and biomedical discovery.">
 <style>
 :root {
     --navy: #10243A;
@@ -17,23 +14,9 @@
     --white: #FFFFFF;
     --text: #263746;
 }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: var(--text);
-    line-height: 1.7;
-    background: var(--white);
-}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; color: var(--text); line-height: 1.7; background: var(--white); }
 
 header {
     background: var(--white);
@@ -42,348 +25,129 @@ header {
     align-items: center;
     justify-content: space-between;
     border-bottom: 1px solid #E8EDF1;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
-
-.logo {
-    color: var(--navy);
-    font-size: 21px;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-}
-
-.logo span {
-    display: block;
-    font-size: 11px;
-    color: var(--teal);
-    letter-spacing: 3px;
-}
-
-nav {
-    display: flex;
-    gap: 22px;
-}
-
-nav a {
-    text-decoration: none;
-    color: var(--navy);
-    font-size: 13px;
-    font-weight: 600;
-}
-
-nav a:hover {
-    color: var(--teal);
-}
+.logo { color: var(--navy); font-size: 21px; font-weight: bold; letter-spacing: 0.5px; }
+.logo span { display: block; font-size: 11px; color: var(--teal); letter-spacing: 3px; }
+nav { display: flex; gap: 22px; }
+nav a { text-decoration: none; color: var(--navy); font-size: 13px; font-weight: 600; }
+nav a:hover { color: var(--teal); }
 
 .hero {
     background: linear-gradient(120deg, #10243A, #1B4660);
     color: white;
-    padding: 125px 10%;
-}
-
-.hero-content {
-    max-width: 850px;
-}
-
-.eyebrow {
-    color: #80C7BB;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-.hero h1 {
-    font-size: clamp(36px, 5vw, 61px);
-    line-height: 1.15;
-    margin: 25px 0;
-}
-
-.hero p {
-    font-size: 18px;
-    max-width: 700px;
-    color: #DCE7EE;
-}
-
-.button {
-    display: inline-block;
-    margin-top: 35px;
-    padding: 13px 27px;
-    background: var(--teal);
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 4px;
-}
-
-.button-small {
-    display: inline-block;
-    margin-top: 18px;
-    padding: 9px 18px;
-    background: transparent;
-    color: var(--teal);
-    border: 1.5px solid var(--teal);
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 13px;
-    border-radius: 4px;
-}
-
-.button-small:hover {
-    background: var(--teal);
-    color: white;
-}
-
-section {
-    padding: 85px 10%;
-}
-
-.section-label {
-    color: var(--teal);
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-}
-
-h2 {
-    color: var(--navy);
-    font-size: 34px;
-    margin: 15px 0 25px;
-}
-
-.about {
-    max-width: 900px;
-}
-
-.about p {
-    font-size: 17px;
-    color: #526371;
-}
-
-.mission {
-    background: var(--light);
-}
-
-.mission-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.card {
-    background: white;
-    padding: 30px;
-    border: 1px solid #E5EBEF;
-    border-radius: 6px;
-}
-
-.card h3 {
-    color: var(--navy);
-    font-size: 19px;
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: #60717E;
-    font-size: 14px;
-}
-
-.card ul {
-    margin-top: 12px;
-    padding-left: 18px;
-    color: #60717E;
-    font-size: 14px;
-}
-
-.card ul li {
-    margin-bottom: 5px;
-}
-
-.projects {
-    background: white;
-}
-
-.project-note {
-    background: var(--light);
-    padding: 25px;
-    border-left: 4px solid var(--teal);
-    max-width: 850px;
-    color: #526371;
-}
-
-.education {
-    background: var(--light);
-}
-
-.course-intro {
-    max-width: 850px;
-    color: #526371;
-    font-size: 16px;
-    margin-bottom: 10px;
-}
-
-.course-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.course-card {
-    background: white;
-    padding: 30px;
-    border: 1px solid #E5EBEF;
-    border-radius: 6px;
-    display: flex;
-    flex-direction: column;
-}
-
-.course-card h3 {
-    color: var(--navy);
-    font-size: 18px;
-    margin-bottom: 10px;
-}
-
-.course-card p {
-    color: #60717E;
-    font-size: 14px;
-    margin-bottom: 8px;
-}
-
-.course-card ul {
-    margin-top: 8px;
-    padding-left: 18px;
-    color: #60717E;
-    font-size: 13px;
-    flex-grow: 1;
-}
-
-.course-card ul li {
-    margin-bottom: 4px;
-}
-
-.academy-cta {
-    margin-top: 45px;
-    background: white;
-    padding: 35px;
-    border-left: 4px solid var(--teal);
-    max-width: 850px;
-}
-
-.academy-cta h3 {
-    color: var(--navy);
-    font-size: 20px;
-    margin-bottom: 12px;
-}
-
-.academy-cta p {
-    color: #526371;
-    font-size: 15px;
-}
-
-.publications {
-    background: white;
-}
-
-.pub-note {
-    background: var(--light);
-    padding: 25px;
-    border-left: 4px solid var(--teal);
-    max-width: 850px;
-    color: #526371;
-}
-
-.opportunities {
-    background: var(--light);
-}
-
-.opp-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.opp-card {
-    background: white;
-    padding: 30px;
-    border: 1px solid #E5EBEF;
-    border-radius: 6px;
-}
-
-.opp-card h3 {
-    color: var(--navy);
-    font-size: 18px;
-    margin-bottom: 12px;
-}
-
-.opp-card p {
-    color: #60717E;
-    font-size: 14px;
-    margin-bottom: 10px;
-}
-
-.contact {
-    background: var(--navy);
-    color: white;
-}
-
-.contact h2 {
-    color: white;
-}
-
-.contact p {
-    color: #DCE7EE;
-}
-
-.contact-info {
-    margin-top: 30px;
-    font-size: 15px;
-    color: #DCE7EE;
-    line-height: 2;
-}
-
-.contact-info a {
-    color: #80C7BB;
-    text-decoration: none;
-}
-
-.contact-info a:hover {
-    text-decoration: underline;
-}
-
-footer {
-    background: #0B1928;
-    color: #B8C6D0;
-    padding: 30px 10%;
-    font-size: 12px;
+    padding: 100px 10% 80px;
     text-align: center;
 }
+.hero-content { max-width: 900px; margin: 0 auto; }
+.eyebrow { color: #80C7BB; text-transform: uppercase; letter-spacing: 3px; font-size: 12px; font-weight: bold; }
+.hero h1 { font-size: clamp(32px, 5vw, 55px); line-height: 1.2; margin: 25px 0; }
+.hero p { font-size: 18px; max-width: 750px; margin: 0 auto; color: #DCE7EE; }
+.hero-buttons { margin-top: 40px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+.button {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--teal);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.button:hover { background: #3d857d; }
+.button-outline {
+    display: inline-block;
+    padding: 14px 30px;
+    background: transparent;
+    color: white;
+    border: 2px solid rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.button-outline:hover { background: rgba(255,255,255,0.1); border-color: white; }
 
-@media (max-width: 750px) {
-    header {
-        flex-direction: column;
-        gap: 18px;
-    }
+section { padding: 80px 10%; }
+.section-label { color: var(--teal); font-size: 12px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; }
+h2 { color: var(--navy); font-size: 34px; margin: 15px 0 25px; }
 
-    nav {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 14px;
-    }
+/* Call for Researchers Section */
+.call-section { background: var(--light); }
+.call-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 50px; align-items: start; }
+.call-text h2 { margin-bottom: 20px; }
+.call-text p { font-size: 16px; color: #526371; margin-bottom: 15px; }
+.call-areas { list-style: none; margin-top: 25px; }
+.call-areas li {
+    background: white;
+    padding: 12px 18px;
+    margin-bottom: 10px;
+    border-left: 3px solid var(--teal);
+    font-size: 15px;
+    color: var(--navy);
+    font-weight: 500;
+    border-radius: 0 4px 4px 0;
+}
+.deadline-box {
+    background: var(--navy);
+    color: white;
+    padding: 35px;
+    border-radius: 8px;
+    text-align: center;
+}
+.deadline-box .label { color: #80C7BB; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; }
+.deadline-box .date { font-size: 28px; font-weight: bold; margin-bottom: 20px; }
+.deadline-box p { color: #DCE7EE; font-size: 14px; margin-bottom: 25px; }
+.deadline-box .button { width: 100%; text-align: center; }
 
-    .hero {
-        padding: 85px 8%;
-    }
+/* Poster Placeholder */
+.poster-section { background: white; text-align: center; }
+.poster-placeholder {
+    max-width: 700px;
+    margin: 40px auto 0;
+    background: var(--light);
+    border: 2px dashed #B8C6D0;
+    border-radius: 8px;
+    padding: 80px 40px;
+    color: #60717E;
+}
+.poster-placeholder p { font-size: 15px; }
+.poster-placeholder .hint { font-size: 13px; color: #8A9BA8; margin-top: 10px; }
 
-    section {
-        padding: 65px 8%;
-    }
+/* About Section */
+.about-section { background: white; }
+.about-content { max-width: 900px; }
+.about-content p { font-size: 17px; color: #526371; margin-bottom: 15px; }
+
+/* Research Areas */
+.research-section { background: var(--light); }
+.research-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 25px; margin-top: 40px; }
+.card { background: white; padding: 30px; border: 1px solid #E5EBEF; border-radius: 6px; }
+.card h3 { color: var(--navy); font-size: 18px; margin-bottom: 12px; }
+.card p { color: #60717E; font-size: 14px; }
+
+/* Contact */
+.contact-section { background: var(--navy); color: white; }
+.contact-section h2 { color: white; }
+.contact-section p { color: #DCE7EE; }
+.contact-info { margin-top: 30px; font-size: 15px; color: #DCE7EE; line-height: 2.2; }
+.contact-info a { color: #80C7BB; text-decoration: none; }
+.contact-info a:hover { text-decoration: underline; }
+
+footer { background: #0B1928; color: #B8C6D0; padding: 30px 10%; font-size: 12px; text-align: center; }
+
+@media (max-width: 800px) {
+    header { flex-direction: column; gap: 18px; }
+    nav { flex-wrap: wrap; justify-content: center; gap: 14px; }
+    .hero { padding: 70px 8%; }
+    section { padding: 60px 8%; }
+    .call-grid { grid-template-columns: 1fr; gap: 35px; }
+    .deadline-box .button { width: auto; display: inline-block; padding: 12px 25px; }
 }
 </style>
 </head>
-
 <body>
 
 <header>
@@ -391,298 +155,160 @@ footer {
         NORBERT WIENER INSTITUTE
         <span>NWI · RESEARCH & TECHNOLOGY</span>
     </div>
-
     <nav>
+        <a href="#call">Call for Researchers</a>
         <a href="#about">About</a>
         <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#publications">Publications</a>
-        <a href="#opportunities">Opportunities</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
 <main>
 
+<!-- HERO -->
 <section class="hero">
     <div class="hero-content">
-        <div class="eyebrow">Trustworthy AI for Scientific and Biomedical Discovery</div>
-
-        <h1>Advancing Computational Intelligence for Science and Industry</h1>
-
+        <div class="eyebrow">International Call for Researchers</div>
+        <h1>Join Our International Research Community</h1>
         <p>
-            Developing trustworthy artificial intelligence and computational
-            approaches to advance scientific discovery and biomedical research.
+            Norbert Wiener Institute (NWI) is expanding its global research network and invites
+            researchers, academics, and specialists worldwide to collaborate on trustworthy AI
+            and scientific discovery.
         </p>
-
-        <a href="#research" class="button">Explore Our Research</a>
+        <div class="hero-buttons">
+            <a href="#call" class="button">View Open Positions</a>
+            <a href="#about" class="button-outline">About NWI</a>
+        </div>
     </div>
 </section>
 
-<section id="about">
-    <div class="about">
-        <div class="section-label">About NWI</div>
+<!-- CALL FOR RESEARCHERS -->
+<section class="call-section" id="call">
+    <div class="section-label">Open Call</div>
+    <h2>We Are Recruiting Researchers</h2>
 
-        <h2>Research at the Intersection of AI and Science</h2>
+    <div class="call-grid">
+        <div class="call-text">
+            <p>
+                NWI welcomes applications from individuals with expertise or research interests
+                in the following areas:
+            </p>
+            <ul class="call-areas">
+                <li>Artificial Intelligence, Machine Learning & Deep Learning</li>
+                <li>Computational Biology & Bioinformatics</li>
+                <li>Multi-Omics & Systems Biology</li>
+                <li>Women's Health & Reproductive Biology</li>
+                <li>Biomedical Data Science & Clinical Data Analytics</li>
+                <li>Biostatistics & Mathematical Modeling</li>
+                <li>Trustworthy, Explainable & Responsible AI</li>
+                <li>Computational Medicine & Translational Research</li>
+            </ul>
+            <p style="margin-top: 25px;">
+                We are particularly interested in connecting with motivated researchers who value
+                interdisciplinary collaboration, scientific integrity, innovation, and international
+                knowledge exchange.
+            </p>
+        </div>
 
-        <p>
-            Norbert Wiener Institute (NWI) is an independent research and
-            technology organization focused on computational intelligence,
-            trustworthy artificial intelligence, and data-driven scientific
-            discovery.
-        </p>
+        <div class="deadline-box">
+            <div class="label">Application Deadline</div>
+            <div class="date">31 January 2027</div>
+            <p>Submit your application through our online form. We look forward to learning about your research.</p>
+            <a href="https://forms.gle/rp1sFK4C3PhV5e5V9/" target="_blank" class="button">Apply Now</a>
+            <p style="margin-top: 20px; font-size: 13px;">
+                For inquiries: <a href="mailto:norbertwienerinstitute@nwi-institute.org" style="color: #80C7BB;">norbertwienerinstitute@nwi-institute.org</a>
+            </p>
+        </div>
+    </div>
+</section>
 
-        <br>
-
-        <p>
-            Our work explores computational methods that make artificial
-            intelligence more reliable, interpretable, and robust in complex
-            scientific and biomedical environments.
-        </p>
-
-        <br>
-
-        <p>
-            The institute takes its name from Norbert Wiener, whose work on
-            cybernetics and feedback systems established the foundations of
-            modern computational thinking — and whose later writings warned
-            about the ethical responsibilities that accompany technological power.
+<!-- POSTER PLACEHOLDER -->
+<section class="poster-section">
+    <div class="section-label">Official Poster</div>
+    <h2>Share Our Call</h2>
+    <div class="poster-placeholder">
+        <p><strong>📌 Poster Placeholder</strong></p>
+        <p class="hint">
+            Upload your poster image file to the same folder as this HTML file,<br>
+            then replace this block with: <code>&lt;img src="poster.jpg" alt="NWI Call for Researchers" style="max-width:100%; border-radius:8px;"&gt;</code>
         </p>
     </div>
 </section>
 
-<section class="mission" id="research">
+<!-- ABOUT -->
+<section class="about-section" id="about">
+    <div class="section-label">About NWI</div>
+    <h2>Research at the Intersection of AI and Science</h2>
+    <div class="about-content">
+        <p>
+            Norbert Wiener Institute (NWI) is an independent research and technology organization
+            focused on computational intelligence, trustworthy artificial intelligence, and
+            data-driven scientific discovery.
+        </p>
+        <p>
+            Our work explores computational methods that make artificial intelligence more reliable,
+            interpretable, and robust in complex scientific and biomedical environments.
+        </p>
+        <p>
+            The institute takes its name from Norbert Wiener, whose work on cybernetics and feedback
+            systems established the foundations of modern computational thinking — and whose later
+            writings warned about the ethical responsibilities that accompany technological power.
+        </p>
+    </div>
+</section>
+
+<!-- RESEARCH AREAS -->
+<section class="research-section" id="research">
     <div class="section-label">Research Directions</div>
-
     <h2>Our Research Areas</h2>
 
-    <div class="mission-grid">
-
+    <div class="research-grid">
         <div class="card">
             <h3>Trustworthy AI</h3>
-            <p>
-                Reliability, uncertainty quantification, calibration,
-                robustness, and distribution shift in machine learning.
-            </p>
+            <p>Reliability, uncertainty quantification, calibration, robustness, and distribution shift in machine learning.</p>
         </div>
-
         <div class="card">
             <h3>Computational Genomics</h3>
-            <p>
-                Computational approaches for genomic interpretation,
-                transcriptomics, and biological data analysis.
-            </p>
+            <p>Computational approaches for genomic interpretation, transcriptomics, and biological data analysis.</p>
         </div>
-
         <div class="card">
             <h3>Multi-Omics Integration</h3>
-            <p>
-                Integrating genomics, transcriptomics, proteomics,
-                metabolomics, and epigenomics.
-            </p>
+            <p>Integrating genomics, transcriptomics, proteomics, metabolomics, and epigenomics.</p>
         </div>
-
         <div class="card">
             <h3>Single-Cell & Spatial Omics</h3>
-            <p>
-                Computational analysis of cellular heterogeneity,
-                spatial organization, and tissue-level biology.
-            </p>
+            <p>Computational analysis of cellular heterogeneity, spatial organization, and tissue-level biology.</p>
         </div>
-
         <div class="card">
             <h3>AI in Biomedical Research</h3>
-            <p>
-                Machine learning methods for clinical prediction,
-                biomedical data analysis, and medical AI reliability.
-            </p>
+            <p>Machine learning methods for clinical prediction, biomedical data analysis, and medical AI reliability.</p>
         </div>
-
         <div class="card">
             <h3>Scientific Machine Learning</h3>
-            <p>
-                Data-driven computational methods for scientific
-                modeling and discovery.
-            </p>
+            <p>Data-driven computational methods for scientific modeling and discovery.</p>
         </div>
-
     </div>
 </section>
 
-<section class="projects" id="projects">
-    <div class="section-label">Research & Development</div>
-
-    <h2>Research Projects</h2>
-
-    <div class="project-note">
-        NWI is developing computational research projects and open
-        scientific tools focused on trustworthy AI, biomedical
-        data analysis, and computational discovery.
-
-        Further project descriptions and research outputs
-        will be published as they become available.
-    </div>
-</section>
-
-<section class="education" id="education">
-    <div class="section-label">Education & Professional Training</div>
-
-    <h2>NWI Academy</h2>
-
-    <p class="course-intro">
-        NWI Academy offers specialized educational programs in computational science,
-        artificial intelligence, biomedical data analysis, and scientific programming.
-        Our courses connect theoretical foundations with practical applications,
-        helping learners develop the computational skills required for research,
-        innovation, and professional development.
-    </p>
-
-    <div class="course-grid">
-
-        <div class="course-card">
-            <h3>Computational Neuroscience</h3>
-            <p>Explore the computational principles underlying neural systems.</p>
-            <ul>
-                <li>Mathematical models of neurons</li>
-                <li>Leaky Integrate-and-Fire & Hodgkin–Huxley models</li>
-                <li>Biological neural networks</li>
-                <li>Neural coding and information theory</li>
-                <li>Computational analysis of neural data</li>
-            </ul>
-            <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button-small">Express Interest</a>
-        </div>
-
-        <div class="course-card">
-            <h3>Data Analytics & Business Intelligence</h3>
-            <p>Transform raw data into meaningful insights.</p>
-            <ul>
-                <li>Data analysis fundamentals</li>
-                <li>SQL and database concepts</li>
-                <li>Data cleaning and preparation</li>
-                <li>Data visualization</li>
-                <li>Power BI and dashboard development</li>
-            </ul>
-            <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button-small">Express Interest</a>
-        </div>
-
-        <div class="course-card">
-            <h3>Scientific Python</h3>
-            <p>Python programming for scientific computing and research.</p>
-            <ul>
-                <li>Python fundamentals</li>
-                <li>NumPy and Pandas</li>
-                <li>Data visualization</li>
-                <li>Scientific computing</li>
-                <li>Practical research projects</li>
-            </ul>
-            <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button-small">Express Interest</a>
-        </div>
-
-        <div class="course-card">
-            <h3>EEG Signal Processing with Python</h3>
-            <p>Computational methods for neural signal analysis.</p>
-            <ul>
-                <li>EEG fundamentals</li>
-                <li>Signal preprocessing</li>
-                <li>Filtering and artifact detection</li>
-                <li>Frequency-domain analysis</li>
-                <li>Feature extraction & ML for EEG</li>
-            </ul>
-            <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button-small">Express Interest</a>
-        </div>
-
-    </div>
-
-    <div class="academy-cta">
-        <h3>Interested in Our Courses?</h3>
-        <p>
-            Complete the pre-registration form to express your interest.
-            Course schedules, duration, prerequisites, and fees will be announced separately.
-            Submitting this form does not constitute final enrollment or create a payment obligation.
-        </p>
-        <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="button">Pre-Register for Courses</a>
-    </div>
-</section>
-
-<section class="publications" id="publications">
-    <div class="section-label">Scientific Output</div>
-
-    <h2>Publications</h2>
-
-    <div class="pub-note">
-        NWI publications — including peer-reviewed articles, preprints, technical reports,
-        and open scientific resources — will be listed here as they become available.
-        We are committed to open, reproducible, and transparent scientific communication.
-    </div>
-</section>
-
-<section class="opportunities" id="opportunities">
-    <div class="section-label">Join & Collaborate</div>
-
-    <h2>Opportunities</h2>
-
-    <div class="opp-grid">
-
-        <div class="opp-card">
-            <h3>Research Collaboration</h3>
-            <p>
-                We welcome collaborations with universities, research centers,
-                and industry partners working on trustworthy AI, computational biology,
-                and biomedical data science.
-            </p>
-            <a href="mailto:research@nwi-institute.org" class="button-small">Contact Research Team</a>
-        </div>
-
-        <div class="opp-card">
-            <h3>Graduate & Early-Career Researchers</h3>
-            <p>
-                Opportunities for graduate students and early-career researchers
-                interested in computational research, scientific machine learning,
-                and biomedical AI.
-            </p>
-            <a href="mailto:join@nwi-institute.org" class="button-small">Express Interest</a>
-        </div>
-
-        <div class="opp-card">
-            <h3>Industry & Applied Projects</h3>
-            <p>
-                NWI engages with industry partners on applied research, data analysis,
-                and computational modeling projects in health, life sciences,
-                and AI-driven domains.
-            </p>
-            <a href="mailto:contact@nwi-institute.org" class="button-small">Discuss a Project</a>
-        </div>
-
-    </div>
-</section>
-
-<section class="contact" id="contact">
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
     <div class="section-label">Connect With Us</div>
-
     <h2>Collaborate With NWI</h2>
-
     <p>
-        We welcome scientific collaboration, research discussions,
-        and connections with researchers working across computational
-        intelligence and biomedical discovery.
+        We welcome scientific collaboration, research discussions, and connections with
+        researchers working across computational intelligence and biomedical discovery.
     </p>
-
     <div class="contact-info">
-        General Inquiries: <a href="mailto:contact@nwi-institute.org">contact@nwi-institute.org</a><br>
-        Research Collaborations: <a href="mailto:research@nwi-institute.org">research@nwi-institute.org</a><br>
-        Join & Opportunities: <a href="mailto:join@nwi-institute.org">join@nwi-institute.org</a>
+        General Inquiries: <a href="mailto:norbertwienerinstitute@proton.me">norbertwienerinstitute@proton.me</a><br>
+        Research Collaborations: <a href="mailto:norbertwienerinstitute@proton.me">norbertwienerinstitute@proton.me</a><br>
+        Applications & Opportunities: <a href="mailto:norbertwienerinstitute@proton.me">norbertwienerinstitute@proton.me</a>
     </div>
-
-    <a href="mailto:contact@nwi-institute.org" class="button">Contact NWI</a>
 </section>
 
 </main>
 
 <footer>
-    © 2026 Norbert Wiener Institute (NWI).
-    Independent Research & Technology Organization.
-    All rights reserved.
+    © 2026 Norbert Wiener Institute (NWI). Independent Research & Technology Organization. All rights reserved.
 </footer>
 
 </body>
