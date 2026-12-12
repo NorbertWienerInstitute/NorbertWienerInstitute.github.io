@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -76,10 +75,15 @@ header {
   gap:14px;
 }
 
-.logo {
-  width:53px;
-  height:53px;
-  flex-shrink:0;
+/* تغییر یافته: استایل لوگوی جدید */
+.logo-img {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  background-color: white;
+  border-radius: 8px;
+  padding: 4px;
+  object-fit: contain;
 }
 
 .brand-title {
@@ -649,13 +653,8 @@ footer strong {
 
 <a class="brand" href="#home">
 
-<svg class="logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-<rect x="3" y="3" width="94" height="94" fill="none" stroke="#b69a68" stroke-width="1.5"/>
-<path d="M22 76 V24 L78 76 V24" fill="none" stroke="#e4d4b3" stroke-width="5"/>
-<path d="M22 24 H78" fill="none" stroke="#b69a68" stroke-width="1.5"/>
-<circle cx="22" cy="24" r="3" fill="#b69a68"/>
-<circle cx="78" cy="76" r="3" fill="#b69a68"/>
-</svg>
+<!-- تغییر یافته: تگ img به جای SVG برای لوگو -->
+<img src="logo.jpg" alt="Norbert Wiener Institute Logo" class="logo-img">
 
 <span class="brand-title">
 NORBERT WIENER INSTITUTE
@@ -977,6 +976,7 @@ Official announcement of the NWI International Call for Researchers.
 </p>
 
 <div class="poster-frame">
+<!-- تغییر یافته: تصویر پوستر شما -->
 <img
 src="poster.jpg"
 alt="Norbert Wiener Institute — International Call for Researchers"
