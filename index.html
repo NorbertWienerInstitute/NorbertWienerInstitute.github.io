@@ -1,901 +1,1030 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Norbert Wiener Institute - Trustworthy AI for Scientific and Biomedical Discovery. International Call for Researchers.">
-  <title>Norbert Wiener Institute | Research & Technology</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --navy: #0F2438;
-      --navy-light: #1B3A54;
-      --teal: #2E9C91;
-      --teal-dark: #237A71;
-      --text: #2A3644;
-      --muted: #5A6B7A;
-      --light: #F4F7FA;
-      --white: #FFFFFF;
-      --border: #E3E9EF;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Inter', Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-      color: var(--text);
-      background: var(--white);
-    }
-
-    /* ---------- Header ---------- */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255,255,255,0.97);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .header-inner {
-      max-width: 1150px;
-      margin: 0 auto;
-      padding: 12px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-      flex-shrink: 0;
-    }
-
-    .brand img {
-      height: 60px;
-      width: auto;
-      display: block;
-    }
-
-    nav {
-      display: flex;
-      gap: 26px;
-      align-items: center;
-    }
-
-    nav a {
-      color: var(--navy);
-      text-decoration: none;
-      font-size: 13.5px;
-      font-weight: 600;
-      transition: color 0.15s;
-      white-space: nowrap;
-    }
-
-    nav a:hover { color: var(--teal); }
-
-    .nav-cta {
-      background: var(--teal);
-      color: white !important;
-      padding: 9px 18px;
-      border-radius: 6px;
-      font-size: 13px !important;
-      transition: background 0.15s;
-    }
-
-    .nav-cta:hover { background: var(--teal-dark); }
-
-    /* ---------- Hero ---------- */
-    .hero {
-      background:
-        radial-gradient(circle at 85% 20%, rgba(46,156,145,0.28), transparent 55%),
-        linear-gradient(135deg, #0F2438 0%, #163350 55%, #1B3A54 100%);
-      color: white;
-      padding: 110px 24px 100px;
-    }
-
-    .hero-inner {
-      max-width: 1150px;
-      margin: 0 auto;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      color: #8ED8D0;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      margin-bottom: 22px;
-    }
-
-    .hero h1 {
-      font-size: clamp(34px, 5.2vw, 58px);
-      line-height: 1.12;
-      font-weight: 800;
-      letter-spacing: -0.8px;
-      max-width: 820px;
-      margin-bottom: 22px;
-    }
-
-    .hero p {
-      font-size: 18px;
-      color: #D3E0EA;
-      max-width: 680px;
-      margin-bottom: 36px;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 40px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 14px 28px;
-      border-radius: 7px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 15px;
-      transition: all 0.18s;
-    }
-
-    .btn-primary {
-      background: var(--teal);
-      color: white;
-    }
-
-    .btn-primary:hover { background: var(--teal-dark); transform: translateY(-1px); }
-
-    .btn-outline {
-      background: transparent;
-      color: white;
-      border: 1.5px solid rgba(255,255,255,0.45);
-    }
-
-    .btn-outline:hover {
-      border-color: white;
-      background: rgba(255,255,255,0.08);
-    }
-
-    .deadline-bar {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(142,216,208,0.35);
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-size: 14px;
-      color: #E5EEF4;
-    }
-
-    .deadline-bar strong { color: #8ED8D0; }
-
-    .deadline-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #8ED8D0;
-      box-shadow: 0 0 0 4px rgba(142,216,208,0.2);
-    }
-
-    /* ---------- Section shell ---------- */
-    section { padding: 85px 24px; }
-    .container { max-width: 1150px; margin: 0 auto; }
-
-    .section-label {
-      color: var(--teal);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-    }
-
-    h2 {
-      color: var(--navy);
-      font-size: clamp(26px, 3.4vw, 38px);
-      font-weight: 800;
-      letter-spacing: -0.4px;
-      line-height: 1.2;
-      margin-bottom: 20px;
-    }
-
-    .lead {
-      font-size: 17px;
-      color: var(--muted);
-      max-width: 780px;
-    }
-
-    /* ---------- About ---------- */
-    .about { background: var(--white); }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 60px;
-      align-items: start;
-      margin-top: 40px;
-    }
-
-    .about-text p {
-      font-size: 16.5px;
-      color: var(--muted);
-      margin-bottom: 18px;
-    }
-
-    .about-text p strong { color: var(--navy); }
-
-    .about-cards { display: grid; gap: 16px; }
-
-    .about-card {
-      background: var(--light);
-      padding: 22px 24px;
-      border-radius: 10px;
-      border-left: 4px solid var(--teal);
-    }
-
-    .about-card h4 {
-      color: var(--navy);
-      font-size: 15px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .about-card p {
-      color: var(--muted);
-      font-size: 14px;
-      margin: 0;
-    }
-
-    /* ---------- Research ---------- */
-    .research { background: var(--light); }
-
-    .research-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 22px;
-      margin-top: 44px;
-    }
-
-    .research-card {
-      background: white;
-      padding: 32px 28px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-
-    .research-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 12px 28px rgba(15,36,56,0.08);
-    }
-
-    .research-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 9px;
-      background: rgba(46,156,145,0.12);
-      color: var(--teal);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 17px;
-      margin-bottom: 18px;
-    }
-
-    .research-card h3 {
-      color: var(--navy);
-      font-size: 17px;
-      font-weight: 700;
-      margin-bottom: 10px;
-      line-height: 1.35;
-    }
-
-    .research-card p {
-      color: var(--muted);
-      font-size: 14.5px;
-      margin: 0;
-    }
-
-    /* ---------- Call ---------- */
-    .call {
-      background: linear-gradient(160deg, #0F2438 0%, #173553 100%);
-      color: white;
-    }
-
-    .call .section-label { color: #8ED8D0; }
-    .call h2 { color: white; }
-    .call .lead { color: #C8D7E2; }
-
-    .call-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 56px;
-      margin-top: 44px;
-      align-items: start;
-    }
-
-    .call-areas {
-      list-style: none;
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px 18px;
-      margin-top: 24px;
-    }
-
-    .call-areas li {
-      background: rgba(255,255,255,0.06);
-      border: 1px solid rgba(142,216,208,0.22);
-      padding: 12px 16px;
-      border-radius: 8px;
-      font-size: 14px;
-      color: #E1EBF2;
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      line-height: 1.45;
-    }
-
-    .call-areas li::before {
-      content: "▸";
-      color: #8ED8D0;
-      font-size: 13px;
-      line-height: 1.55;
-      flex-shrink: 0;
-    }
-
-    .call-box {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(142,216,208,0.28);
-      border-radius: 14px;
-      padding: 36px 32px;
-      text-align: center;
-    }
-
-    .call-box .label {
-      color: #8ED8D0;
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-
-    .call-box .date {
-      font-size: 30px;
-      font-weight: 800;
-      color: white;
-      margin-bottom: 8px;
-      letter-spacing: -0.5px;
-    }
-
-    .call-box p {
-      color: #C8D7E2;
-      font-size: 14px;
-      margin-bottom: 24px;
-    }
-
-    .call-box .btn { width: 100%; text-align: center; }
-
-    .call-box .inquiry {
-      margin-top: 20px;
-      font-size: 13px;
-      color: #A9BDCB;
-    }
-
-    .call-box .inquiry a {
-      color: #8ED8D0;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .call-box .inquiry a:hover { text-decoration: underline; }
-
-    /* ---------- Poster ---------- */
-    .poster-section { background: var(--white); }
-
-    .poster-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 56px;
-      align-items: center;
-      margin-top: 40px;
-    }
-
-    .poster-image-wrap {
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 18px 50px rgba(15,36,56,0.15);
-      border: 1px solid var(--border);
-    }
-
-    .poster-image-wrap img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .poster-text p {
-      font-size: 16.5px;
-      color: var(--muted);
-      margin-bottom: 18px;
-    }
-
-    .poster-text .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 22px 0 28px;
-    }
-
-    .tag {
-      background: rgba(46,156,145,0.1);
-      color: var(--teal-dark);
-      font-size: 12.5px;
-      font-weight: 600;
-      padding: 6px 12px;
-      border-radius: 20px;
-    }
-
-    /* ---------- Contact ---------- */
-    .contact { background: var(--light); text-align: center; }
-    .contact .lead { margin: 0 auto 32px; }
-
-    .contact-methods {
-      display: flex;
-      justify-content: center;
-      gap: 18px;
-      flex-wrap: wrap;
-      margin-top: 12px;
-    }
-
-    .contact-method {
-      background: white;
-      border: 1px solid var(--border);
-      padding: 22px 30px;
-      border-radius: 10px;
-      text-decoration: none;
-      color: var(--navy);
-      font-weight: 600;
-      font-size: 15px;
-      transition: border-color 0.15s, transform 0.15s;
-    }
-
-    .contact-method:hover {
-      border-color: var(--teal);
-      transform: translateY(-2px);
-    }
-
-    .contact-method small {
-      display: block;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 500;
-      margin-bottom: 6px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-    }
-
-    /* ---------- Footer ---------- */
-    footer {
-      background: var(--navy);
-      color: #B9C9D5;
-      padding: 60px 24px 30px;
-    }
-
-    .footer-inner {
-      max-width: 1150px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 48px;
-      padding-bottom: 36px;
-      border-bottom: 1px solid rgba(255,255,255,0.1);
-    }
-
-    .footer-brand {
-      margin-bottom: 18px;
-    }
-
-    /* لوگو در فوتر: کادر سفید گرد تا لوگوی بدون بکگراند دیده شود */
-    .footer-brand img {
-      height: 80px;
-      width: auto;
-      display: block;
-      background: white;
-      padding: 10px 16px;
-      border-radius: 10px;
-    }
-
-    footer p {
-      font-size: 13.5px;
-      line-height: 1.7;
-      color: #A4B6C3;
-    }
-
-    footer h4 {
-      color: white;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-
-    footer ul { list-style: none; }
-    footer ul li { margin-bottom: 10px; }
-    footer ul a {
-      color: #A4B6C3;
-      text-decoration: none;
-      font-size: 13.5px;
-      transition: color 0.15s;
-    }
-    footer ul a:hover { color: #8ED8D0; }
-
-    .footer-bottom {
-      max-width: 1150px;
-      margin: 26px auto 0;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-size: 12.5px;
-      color: #8A9CAB;
-    }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width: 900px) {
-      .about-grid,
-      .call-grid,
-      .poster-grid {
-        grid-template-columns: 1fr;
-        gap: 36px;
-      }
-
-      .footer-inner {
-        grid-template-columns: 1fr 1fr;
-        gap: 36px;
-      }
-    }
-
-    @media (max-width: 720px) {
-      .header-inner {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 14px;
-      }
-
-      .brand img { height: 52px; }
-
-      nav {
-        flex-wrap: wrap;
-        gap: 14px;
-        width: 100%;
-      }
-
-      .hero { padding: 80px 20px 70px; }
-      section { padding: 60px 20px; }
-
-      .call-areas { grid-template-columns: 1fr; }
-
-      .footer-inner { grid-template-columns: 1fr; }
-
-      .footer-bottom { flex-direction: column; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101c2b">
+
+<title>Norbert Wiener Institute | Research & Technology</title>
+
+<meta name="description" content="Norbert Wiener Institute — Trustworthy AI for Scientific and Biomedical Discovery. Research, technology and education.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy:#101c2b;
+  --navy2:#192b40;
+  --navy3:#243a50;
+  --gold:#b69a68;
+  --gold2:#d5c29b;
+  --cream:#f7f5f0;
+  --white:#fff;
+  --ink:#233143;
+  --muted:#75808b;
+  --line:#e7e2d9;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'DM Sans',Arial,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.75;
+}
+
+a { text-decoration:none; color:inherit; }
+
+.container {
+  width:min(1160px,90%);
+  margin:auto;
+}
+
+.serif {
+  font-family:'Playfair Display',Georgia,serif;
+}
+
+/* HEADER */
+
+header {
+  background:var(--navy);
+  color:white;
+  border-bottom:1px solid rgba(255,255,255,.09);
+}
+
+.header-inner {
+  min-height:94px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:25px;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.logo {
+  width:53px;
+  height:53px;
+  flex-shrink:0;
+}
+
+.brand-title {
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:17px;
+  letter-spacing:1.3px;
+  line-height:1.35;
+}
+
+.brand-subtitle {
+  display:block;
+  color:var(--gold2);
+  font-size:9px;
+  letter-spacing:3px;
+  margin-top:5px;
+  text-transform:uppercase;
+}
+
+nav {
+  display:flex;
+  gap:22px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+nav a {
+  color:#d5dce3;
+  font-size:11px;
+  letter-spacing:1px;
+  transition:.2s;
+}
+
+nav a:hover { color:var(--gold2); }
+
+/* HERO */
+
+.hero {
+  position:relative;
+  overflow:hidden;
+  color:white;
+  background:
+    radial-gradient(ellipse at 82% 30%,rgba(182,154,104,.16),transparent 36%),
+    linear-gradient(120deg,#101c2b,#1a3047);
+  padding:125px 0 135px;
+}
+
+.hero:after {
+  content:"";
+  position:absolute;
+  width:520px;
+  height:520px;
+  right:-180px;
+  top:-200px;
+  border:1px solid rgba(213,194,155,.17);
+  border-radius:50%;
+  box-shadow:
+    0 0 0 55px rgba(213,194,155,.035),
+    0 0 0 110px rgba(213,194,155,.025);
+  pointer-events:none;
+}
+
+.hero-content {
+  position:relative;
+  z-index:1;
+  max-width:820px;
+}
+
+.eyebrow {
+  color:var(--gold2);
+  font-size:10px;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  margin-bottom:26px;
+}
+
+.hero h1 {
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(42px,6.4vw,76px);
+  font-weight:400;
+  line-height:1.12;
+  letter-spacing:-1px;
+  margin-bottom:28px;
+}
+
+.hero h1 span { color:var(--gold2); }
+
+.hero p {
+  max-width:650px;
+  color:#d1d9e2;
+  font-size:16px;
+  line-height:1.95;
+  margin-bottom:38px;
+}
+
+.actions {
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
+}
+
+.btn {
+  display:inline-block;
+  padding:14px 25px;
+  background:var(--gold);
+  color:var(--navy);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1.2px;
+  transition:.25s;
+}
+
+.btn:hover { background:var(--gold2); }
+
+.btn-outline {
+  display:inline-block;
+  padding:13px 24px;
+  border:1px solid rgba(255,255,255,.45);
+  color:white;
+  font-size:11px;
+  letter-spacing:1.2px;
+  transition:.25s;
+}
+
+.btn-outline:hover {
+  border-color:var(--gold2);
+  color:var(--gold2);
+}
+
+/* INTRO STRIP */
+
+.intro-strip {
+  background:white;
+  border-bottom:1px solid var(--line);
+}
+
+.strip-inner {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+}
+
+.strip-item {
+  padding:25px 18px;
+  text-align:center;
+  border-right:1px solid var(--line);
+}
+
+.strip-item:last-child { border-right:0; }
+
+.strip-item strong {
+  display:block;
+  color:var(--navy);
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:17px;
+  font-weight:500;
+}
+
+.strip-item span {
+  color:var(--muted);
+  font-size:10px;
+  letter-spacing:1.3px;
+  text-transform:uppercase;
+}
+
+/* SECTIONS */
+
+.section { padding:92px 0; }
+
+.section-label {
+  color:#96794a;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:13px;
+}
+
+.section-title {
+  color:var(--navy);
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:clamp(31px,4vw,46px);
+  line-height:1.25;
+  font-weight:400;
+}
+
+.section-intro {
+  max-width:720px;
+  color:var(--muted);
+  font-size:14px;
+  margin-top:18px;
+  line-height:1.95;
+}
+
+/* ABOUT */
+
+.about { background:white; }
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:75px;
+  align-items:center;
+}
+
+.about-copy p {
+  color:#596674;
+  font-size:14px;
+  margin-top:19px;
+}
+
+.mission-box {
+  background:var(--navy);
+  color:white;
+  padding:45px 38px;
+  border-bottom:3px solid var(--gold);
+}
+
+.mission-box .label {
+  color:var(--gold2);
+  font-size:10px;
+  letter-spacing:3px;
+  margin-bottom:20px;
+}
+
+.mission-box p {
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:26px;
+  line-height:1.55;
+}
+
+/* RESEARCH */
+
+.research { background:var(--cream); }
+
+.research-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:42px;
+}
+
+.research-card {
+  background:white;
+  padding:34px 28px;
+  min-height:280px;
+  border-top:2px solid var(--gold);
+  transition:transform .25s,box-shadow .25s;
+}
+
+.research-card:hover {
+  transform:translateY(-5px);
+  box-shadow:0 15px 35px rgba(16,28,43,.08);
+}
+
+.card-number {
+  color:var(--gold);
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:17px;
+  margin-bottom:23px;
+}
+
+.research-card h3 {
+  color:var(--navy);
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:400;
+  font-size:22px;
+  line-height:1.4;
+  margin-bottom:14px;
+}
+
+.research-card p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.9;
+}
+
+/* PRINCIPLES */
+
+.principles {
+  background:var(--navy2);
+  color:white;
+}
+
+.principles .section-title { color:white; }
+
+.principles .section-label { color:var(--gold2); }
+
+.principles .section-intro { color:#c8d2dc; }
+
+.principle-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+  margin-top:45px;
+}
+
+.principle {
+  border-top:1px solid rgba(213,194,155,.5);
+  padding-top:20px;
+}
+
+.principle h3 {
+  color:var(--gold2);
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:20px;
+  font-weight:400;
+  margin-bottom:9px;
+}
+
+.principle p {
+  color:#c9d2dc;
+  font-size:12px;
+  line-height:1.85;
+}
+
+/* ACADEMY */
+
+.academy {
+  background:white;
+}
+
+.academy-panel {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  margin-top:40px;
+  border:1px solid var(--line);
+}
+
+.academy-visual {
+  background:var(--navy);
+  color:white;
+  padding:55px 42px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  min-height:300px;
+}
+
+.academy-visual .academy-name {
+  color:var(--gold2);
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:31px;
+  line-height:1.25;
+}
+
+.academy-visual .academy-caption {
+  margin-top:17px;
+  color:#d0d9e2;
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.academy-copy {
+  padding:48px 40px;
+}
+
+.academy-copy h3 {
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:400;
+  font-size:25px;
+  color:var(--navy);
+  margin-bottom:17px;
+}
+
+.academy-copy p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.95;
+  margin-bottom:14px;
+}
+
+.academy-topics {
+  color:var(--ink);
+  font-size:12px;
+  line-height:2;
+}
+
+/* RESEARCHER CALL */
+
+.call {
+  background:var(--cream);
+}
+
+.call-panel {
+  background:white;
+  padding:46px;
+  display:grid;
+  grid-template-columns:1fr auto;
+  align-items:center;
+  gap:35px;
+  border-left:3px solid var(--gold);
+}
+
+.call-panel h3 {
+  color:var(--navy);
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:28px;
+  font-weight:400;
+  margin-bottom:15px;
+}
+
+.call-panel p {
+  color:var(--muted);
+  font-size:13px;
+  max-width:700px;
+}
+
+.deadline {
+  display:block;
+  color:#987944;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1px;
+  margin-top:20px;
+}
+
+/* POSTER */
+
+.poster {
+  background:white;
+  text-align:center;
+}
+
+.poster-frame {
+  max-width:760px;
+  margin:40px auto 0;
+  padding:13px;
+  background:white;
+  border:1px solid var(--line);
+  box-shadow:0 20px 60px rgba(16,28,43,.1);
+}
+
+.poster-frame img {
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.poster-note {
+  color:var(--muted);
+  font-size:11px;
+  margin-top:18px;
+}
+
+/* CONTACT */
+
+.contact {
+  background:var(--navy);
+  color:white;
+  padding:78px 0;
+}
+
+.contact-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+
+.contact .section-title { color:white; }
+
+.contact .section-label { color:var(--gold2); }
+
+.contact p {
+  color:#cbd5df;
+  font-size:13px;
+  margin-top:12px;
+}
+
+.email {
+  color:var(--gold2);
+  font-size:14px;
+  border-bottom:1px solid var(--gold);
+  padding-bottom:7px;
+  overflow-wrap:anywhere;
+}
+
+/* FOOTER */
+
+footer {
+  background:#0b1521;
+  color:#aab5c0;
+  padding:25px 0;
+  font-size:10px;
+  letter-spacing:.5px;
+}
+
+.footer-inner {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+footer strong {
+  color:var(--gold2);
+  font-weight:500;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .header-inner {
+    flex-direction:column;
+    align-items:flex-start;
+    padding:18px 0;
+  }
+
+  nav { gap:15px; }
+
+  .about-grid { grid-template-columns:1fr; gap:35px; }
+
+  .research-grid { grid-template-columns:1fr; }
+
+  .principle-grid { grid-template-columns:repeat(2,1fr); }
+
+  .academy-panel { grid-template-columns:1fr; }
+
+  .call-panel { grid-template-columns:1fr; }
+
+  .contact-inner {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+
+@media(max-width:520px) {
+  .hero { padding:85px 0 95px; }
+
+  .hero h1 { font-size:42px; }
+
+  .hero p { font-size:14px; }
+
+  .section { padding:65px 0; }
+
+  .strip-inner { grid-template-columns:1fr; }
+
+  .strip-item {
+    border-right:0;
+    border-bottom:1px solid var(--line);
+  }
+
+  .principle-grid { grid-template-columns:1fr; }
+
+  .mission-box { padding:32px 26px; }
+
+  .academy-visual { padding:38px 27px; }
+
+  .academy-copy { padding:32px 25px; }
+
+  .call-panel { padding:28px 24px; }
+
+  .poster-frame { padding:7px; }
+
+  nav a { font-size:10px; }
+}
+</style>
 </head>
 
 <body>
 
-<!-- ================= HEADER ================= -->
-<header>
-  <div class="header-inner">
-    <a href="#" class="brand">
-      <img src="Logo.png" alt="Norbert Wiener Institute">
-    </a>
+<!-- HEADER -->
 
-    <nav>
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#call">Opportunities</a>
-      <a href="#poster">Poster</a>
-      <a href="#contact">Contact</a>
-      <a href="https://forms.gle/rp1sFK4C3PhV5e5V9"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="nav-cta">Apply Now</a>
-    </nav>
-  </div>
+<header>
+<div class="container header-inner">
+
+<a class="brand" href="#home">
+
+<svg class="logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<rect x="3" y="3" width="94" height="94" fill="none" stroke="#b69a68" stroke-width="1.5"/>
+<path d="M22 76 V24 L78 76 V24" fill="none" stroke="#e4d4b3" stroke-width="5"/>
+<path d="M22 24 H78" fill="none" stroke="#b69a68" stroke-width="1.5"/>
+<circle cx="22" cy="24" r="3" fill="#b69a68"/>
+<circle cx="78" cy="76" r="3" fill="#b69a68"/>
+</svg>
+
+<span class="brand-title">
+NORBERT WIENER INSTITUTE
+<span class="brand-subtitle">RESEARCH & TECHNOLOGY</span>
+</span>
+
+</a>
+
+<nav>
+<a href="#about">ABOUT</a>
+<a href="#research">RESEARCH</a>
+<a href="#academy">ACADEMY</a>
+<a href="#opportunities">OPPORTUNITIES</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+</div>
 </header>
 
-<!-- ================= HERO ================= -->
-<section class="hero">
-  <div class="hero-inner">
-    <div class="eyebrow">International Call for Researchers</div>
-    <h1>Join a Global Research Community in Trustworthy AI and Biomedical Discovery</h1>
-    <p>
-      Norbert Wiener Institute (NWI) invites researchers, academics, and specialists
-      worldwide to collaborate on interdisciplinary research in computational
-      intelligence, computational biology, and responsible AI.
-    </p>
 
-    <div class="hero-actions">
-      <a href="https://forms.gle/rp1sFK4C3PhV5e5V9"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="btn btn-primary">Apply to Join NWI</a>
-      <a href="#about" class="btn btn-outline">Learn About NWI</a>
-    </div>
+<!-- HERO -->
 
-    <div class="deadline-bar">
-      <span class="deadline-dot"></span>
-      <span>Application Deadline: <strong>31 January 2027</strong></span>
-    </div>
-  </div>
+<section class="hero" id="home">
+<div class="container hero-content">
+
+<div class="eyebrow">
+Independent Research & Technology Initiative
+</div>
+
+<h1>
+Trustworthy AI for
+<span>Scientific</span> and
+Biomedical Discovery
+</h1>
+
+<p>
+Advancing reliable computational methods and artificial
+intelligence for complex scientific and biomedical challenges.
+Bringing scientific rigor and computational intelligence
+together for discovery.
+</p>
+
+<div class="actions">
+<a href="#research" class="btn">EXPLORE OUR RESEARCH</a>
+<a href="#opportunities" class="btn-outline">RESEARCH WITH NWI</a>
+</div>
+
+</div>
 </section>
 
-<!-- ================= ABOUT ================= -->
-<section class="about" id="about">
-  <div class="container">
-    <div class="section-label">About NWI</div>
-    <h2>Research at the Intersection of AI and Science</h2>
-    <p class="lead">
-      Norbert Wiener Institute (NWI) is an independent research and technology
-      organization focused on advancing computational intelligence and trustworthy
-      artificial intelligence for scientific and biomedical discovery.
-    </p>
 
-    <div class="about-grid">
-      <div class="about-text">
-        <p>
-          NWI aims to foster interdisciplinary research, encourage international
-          scientific collaboration, and support the responsible development of
-          computational methods for complex scientific and healthcare challenges.
-        </p>
-        <p>
-          The institute takes its name from <strong>Norbert Wiener</strong>, whose work
-          on cybernetics and feedback systems established the foundations of modern
-          computational thinking, and whose later writings warned about the ethical
-          responsibilities that accompany technological power.
-        </p>
-      </div>
+<!-- INTRODUCTION STRIP -->
 
-      <div class="about-cards">
-        <div class="about-card">
-          <h4>Interdisciplinary Research</h4>
-          <p>Connecting AI, biology, medicine, and mathematical modeling into a coherent research agenda.</p>
-        </div>
-        <div class="about-card">
-          <h4>International Collaboration</h4>
-          <p>Building a network of researchers across institutions and countries.</p>
-        </div>
-        <div class="about-card">
-          <h4>Responsible Innovation</h4>
-          <p>Promoting trustworthy, explainable, and ethically grounded computational methods.</p>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="intro-strip">
+<div class="container strip-inner">
+
+<div class="strip-item">
+<strong>Trustworthy AI</strong>
+<span>Reliability & Robustness</span>
+</div>
+
+<div class="strip-item">
+<strong>Computational Biology</strong>
+<span>Genomics & Bioinformatics</span>
+</div>
+
+<div class="strip-item">
+<strong>Scientific Discovery</strong>
+<span>AI & Computational Methods</span>
+</div>
+
+</div>
+</div>
+
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+<div class="container about-grid">
+
+<div class="about-copy">
+
+<div class="section-label">THE INSTITUTE</div>
+<h2 class="section-title">About NWI</h2>
+
+<p>
+Norbert Wiener Institute (NWI) is an independent research
+and technology initiative focused on trustworthy artificial
+intelligence, computational science, and biomedical discovery.
+</p>
+
+<p>
+The Institute seeks to advance rigorous computational
+approaches to complex scientific problems, with particular
+attention to model reliability, uncertainty, robustness,
+and responsible AI.
+</p>
+
+<p>
+Inspired by the intellectual legacy of Norbert Wiener,
+NWI connects computational thinking with interdisciplinary
+scientific inquiry.
+</p>
+
+</div>
+
+<div class="mission-box">
+<div class="label">OUR MISSION</div>
+<p>
+To advance reliable computational intelligence
+for meaningful scientific and biomedical discovery.
+</p>
+</div>
+
+</div>
 </section>
 
-<!-- ================= RESEARCH ================= -->
-<section class="research" id="research">
-  <div class="container">
-    <div class="section-label">Research Directions</div>
-    <h2>Our Research Areas</h2>
-    <p class="lead">
-      NWI’s research spans the computational, biological, and ethical dimensions of
-      modern biomedical discovery.
-    </p>
 
-    <div class="research-grid">
-      <div class="research-card">
-        <div class="research-icon">01</div>
-        <h3>Trustworthy AI & Healthcare</h3>
-        <p>Reliable and interpretable machine learning, uncertainty quantification, model calibration, robustness, and AI for clinical prediction.</p>
-      </div>
+<!-- RESEARCH AREAS -->
 
-      <div class="research-card">
-        <div class="research-icon">02</div>
-        <h3>Computational Genomics & Bioinformatics</h3>
-        <p>Computational genomics, multi-omics integration, bioinformatics, and systems-level analysis of biological data.</p>
-      </div>
+<section class="section research" id="research">
+<div class="container">
 
-      <div class="research-card">
-        <div class="research-icon">03</div>
-        <h3>AI for Scientific Discovery</h3>
-        <p>Machine learning and deep learning for scientific modeling, AI-assisted hypothesis generation, and data-driven discovery.</p>
-      </div>
+<div class="section-label">RESEARCH PORTFOLIO</div>
+<h2 class="section-title">Our Research Areas</h2>
 
-      <div class="research-card">
-        <div class="research-icon">04</div>
-        <h3>Biomedical Data Science</h3>
-        <p>Clinical data analytics, biostatistics, and mathematical modeling for translational research.</p>
-      </div>
+<p class="section-intro">
+Three interconnected research directions define the
+Institute's scientific focus.
+</p>
 
-      <div class="research-card">
-        <div class="research-icon">05</div>
-        <h3>Women's Health & Reproductive Biology</h3>
-        <p>Computational and data-driven approaches to women's health, reproductive biology, and related clinical challenges.</p>
-      </div>
+<div class="research-grid">
 
-      <div class="research-card">
-        <div class="research-icon">06</div>
-        <h3>Computational Medicine</h3>
-        <p>Translational computational research bridging biomedical discovery and clinical application.</p>
-      </div>
-    </div>
-  </div>
+<article class="research-card">
+<div class="card-number">01 / AI & HEALTHCARE</div>
+<h3>Trustworthy AI & Healthcare</h3>
+<p>
+Reliable machine learning, uncertainty quantification,
+model calibration, robustness, distribution shift,
+and responsible AI for biomedical research.
+</p>
+</article>
+
+<article class="research-card">
+<div class="card-number">02 / BIOINFORMATICS</div>
+<h3>Computational Genomics & Bioinformatics</h3>
+<p>
+Genomic interpretation, multi-omics integration,
+transcriptomics, computational biology,
+and data-driven biomedical investigation.
+</p>
+</article>
+
+<article class="research-card">
+<div class="card-number">03 / SCIENTIFIC AI</div>
+<h3>AI for Scientific Discovery</h3>
+<p>
+Scientific machine learning, computational modeling,
+intelligent data analysis, and AI-assisted
+scientific investigation.
+</p>
+</article>
+
+</div>
+</div>
 </section>
 
-<!-- ================= CALL FOR RESEARCHERS ================= -->
-<section class="call" id="call">
-  <div class="container">
-    <div class="section-label">Open Call</div>
-    <h2>International Call for Researchers</h2>
-    <p class="lead">
-      NWI welcomes expressions of interest from researchers and specialists who wish
-      to contribute to an international and interdisciplinary research community.
-    </p>
 
-    <div class="call-grid">
-      <div>
-        <p style="color:#C8D7E2; font-size:16px; margin-bottom:8px;">
-          We welcome expertise in areas including:
-        </p>
+<!-- PRINCIPLES -->
 
-        <ul class="call-areas">
-          <li>Artificial Intelligence and Machine Learning</li>
-          <li>Computational Biology and Bioinformatics</li>
-          <li>Multi-omics and Genomics</li>
-          <li>Biomedical Data Science</li>
-          <li>Women's Health and Reproductive Biology</li>
-          <li>Biostatistics and Mathematical Modeling</li>
-          <li>Trustworthy, Explainable and Responsible AI</li>
-          <li>Computational Medicine and Translational Research</li>
-        </ul>
+<section class="section principles">
+<div class="container">
 
-        <p style="color:#C8D7E2; font-size:15px; margin-top:26px;">
-          We are particularly interested in connecting with motivated researchers who
-          value interdisciplinary collaboration, scientific integrity, innovation,
-          and international knowledge exchange.
-        </p>
-      </div>
+<div class="section-label">SCIENTIFIC APPROACH</div>
+<h2 class="section-title">Beyond Predictive Performance</h2>
 
-      <div class="call-box">
-        <div class="label">Application Deadline</div>
-        <div class="date">31 January 2027</div>
-        <p>Submit your application through our online form. We look forward to learning about your research.</p>
+<p class="section-intro">
+Scientific AI should be evaluated not only by what
+it predicts, but also by how reliably and responsibly
+it supports scientific understanding.
+</p>
 
-        <a href="https://forms.gle/rp1sFK4C3PhV5e5V9"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="btn btn-primary">Apply Now</a>
+<div class="principle-grid">
 
-        <div class="inquiry">
-          For inquiries:
-          <a href="mailto:norbertwienerinstitute@proton.me">norbertwienerinstitute@proton.me</a>
-        </div>
-      </div>
-    </div>
-  </div>
+<div class="principle">
+<h3>Reliability</h3>
+<p>Evaluating model behavior and performance under changing conditions.</p>
+</div>
+
+<div class="principle">
+<h3>Uncertainty</h3>
+<p>Understanding confidence, limitations, and uncertainty in computational predictions.</p>
+</div>
+
+<div class="principle">
+<h3>Robustness</h3>
+<p>Investigating model stability across datasets and distributions.</p>
+</div>
+
+<div class="principle">
+<h3>Scientific Rigor</h3>
+<p>Prioritizing reproducibility, methodological clarity, and meaningful evaluation.</p>
+</div>
+
+</div>
+</div>
 </section>
 
-<!-- ================= POSTER ================= -->
-<section class="poster-section" id="poster">
-  <div class="container">
-    <div class="section-label">Official Poster</div>
-    <h2>Share Our Call for Researchers</h2>
 
-    <div class="poster-grid">
-      <div class="poster-image-wrap">
-        <img src="poster.jpg" alt="Norbert Wiener Institute — International Call for Researchers">
-      </div>
+<!-- ACADEMY -->
 
-      <div class="poster-text">
-        <p>
-          Help us reach researchers worldwide by sharing our official call.
-          The poster summarizes NWI’s mission, research directions, and open
-          opportunities for international collaboration.
-        </p>
+<section class="section academy" id="academy">
+<div class="container">
 
-        <div class="tags">
-          <span class="tag">Trustworthy AI</span>
-          <span class="tag">Bioinformatics</span>
-          <span class="tag">Computational Biology</span>
-          <span class="tag">Biomedical Research</span>
-          <span class="tag">Machine Learning</span>
-          <span class="tag">Scientific Discovery</span>
-        </div>
+<div class="section-label">EDUCATION & TRAINING</div>
+<h2 class="section-title">Norbert Wiener Academy</h2>
 
-        <a href="https://forms.gle/rp1sFK4C3PhV5e5V9"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="btn btn-primary">Apply to Join NWI</a>
-      </div>
-    </div>
-  </div>
+<p class="section-intro">
+The educational arm of Norbert Wiener Institute.
+</p>
+
+<div class="academy-panel">
+
+<div class="academy-visual">
+<div class="academy-name">Norbert Wiener<br>Academy</div>
+<div class="academy-caption">
+Scientific Learning · Computational Skills
+</div>
+</div>
+
+<div class="academy-copy">
+
+<h3>Connecting Science and Computation</h3>
+
+<p>
+Norbert Wiener Academy is the educational arm of NWI,
+envisioned to advance scientific and computational skills
+through specialized learning and training.
+</p>
+
+<p>
+Its educational focus includes:
+</p>
+
+<div class="academy-topics">
+Artificial Intelligence & Machine Learning<br>
+Computational Biology & Bioinformatics<br>
+Computational Neuroscience<br>
+Python for Scientific Research<br>
+Scientific Data Analysis
+</div>
+
+</div>
+</div>
+</div>
 </section>
 
-<!-- ================= CONTACT ================= -->
+
+<!-- RESEARCHER CALL -->
+
+<section class="section call" id="opportunities">
+<div class="container">
+
+<div class="section-label">INTERNATIONAL RESEARCH COMMUNITY</div>
+<h2 class="section-title">International Call for Researchers</h2>
+
+<p class="section-intro">
+NWI welcomes expressions of interest from researchers
+and specialists interested in interdisciplinary scientific
+collaboration.
+</p>
+
+<div class="call-panel">
+
+<div>
+<h3>Join the NWI Research Community</h3>
+
+<p>
+We welcome expertise in artificial intelligence,
+machine learning, computational biology, bioinformatics,
+multi-omics, biomedical data science, biostatistics,
+mathematical modeling, trustworthy AI, and related fields.
+</p>
+
+<p style="margin-top:13px;">
+Applications are invited from researchers interested
+in scientific collaboration and future interdisciplinary
+research initiatives.
+</p>
+
+<span class="deadline">
+APPLICATION DEADLINE — 31 JANUARY 2027
+</span>
+</div>
+
+<div>
+<a class="btn"
+href="https://forms.gle/rp1sFK4C3PhV5e5V9/"
+target="_blank" rel="noopener">
+SUBMIT APPLICATION
+</a>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<!-- POSTER -->
+
+<section class="section poster" id="poster">
+<div class="container">
+
+<div class="section-label">OFFICIAL ANNOUNCEMENT</div>
+<h2 class="section-title">Researcher Recruitment Poster</h2>
+
+<p class="section-intro" style="margin-left:auto;margin-right:auto;">
+Official announcement of the NWI International Call for Researchers.
+</p>
+
+<div class="poster-frame">
+<img
+src="poster.jpg"
+alt="Norbert Wiener Institute — International Call for Researchers"
+loading="lazy">
+</div>
+
+</div>
+</section>
+
+
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
-  <div class="container">
-    <div class="section-label">Contact</div>
-    <h2>Connect with NWI</h2>
-    <p class="lead">
-      For research collaboration, institutional inquiries, and general communication,
-      please reach out to us.
-    </p>
+<div class="container contact-inner">
 
-    <div class="contact-methods">
-      <a href="mailto:norbertwienerinstitute@proton.me" class="contact-method">
-        <small>Email</small>
-        norbertwienerinstitute@proton.me
-      </a>
+<div>
+<div class="section-label">CONTACT</div>
+<h2 class="section-title">Connect with NWI</h2>
+<p>
+For research collaboration and institutional inquiries.
+</p>
+</div>
 
-      <a href="https://forms.gle/rp1sFK4C3PhV5e5V9"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="contact-method">
-        <small>Application Form</small>
-        Submit Your Expression of Interest
-      </a>
-    </div>
-  </div>
+<div>
+<a class="email" href="mailto:norbertwienerinstitute@proton.me">
+norbertwienerinstitute@proton.me
+</a>
+</div>
+
+</div>
 </section>
 
-<!-- ================= FOOTER ================= -->
+
+<!-- FOOTER -->
+
 <footer>
-  <div class="footer-inner">
-    <div>
-      <div class="footer-brand">
-        <img src="Logo.png" alt="NWI Logo">
-      </div>
-      <p>
-        An independent research and technology organization advancing trustworthy AI,
-        computational biology, and scientific and biomedical discovery.
-      </p>
-    </div>
+<div class="container footer-inner">
 
-    <div>
-      <h4>Quick Links</h4>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#research">Research Areas</a></li>
-        <li><a href="#call">Opportunities</a></li>
-        <li><a href="#poster">Official Poster</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </div>
+<div>
+<strong>NORBERT WIENER INSTITUTE</strong>
+&nbsp; | &nbsp; RESEARCH & TECHNOLOGY
+</div>
 
-    <div>
-      <h4>Contact</h4>
-      <ul>
-        <li><a href="mailto:norbertwienerinstitute@proton.me">norbertwienerinstitute@proton.me</a></li>
-        <li><a href="https://forms.gle/rp1sFK4C3PhV5e5V9" target="_blank" rel="noopener noreferrer">Application Form</a></li>
-      </ul>
-    </div>
-  </div>
+<div>
+© 2026 Norbert Wiener Institute. All rights reserved.
+</div>
 
-  <div class="footer-bottom">
-    <span>© 2026 Norbert Wiener Institute (NWI). All rights reserved.</span>
-    <span>Trustworthy AI for Scientific and Biomedical Discovery</span>
-  </div>
+</div>
 </footer>
 
 </body>
